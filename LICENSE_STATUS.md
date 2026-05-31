@@ -1,9 +1,9 @@
 # License Status
 
-Repository license still needs final confirmation before public upload.
+Repository license boundary for public upload.
 
-Recommended boundary:
+Applied boundary:
 
-- Author-created derived workbooks and repository documentation: release under an open data/documentation license selected by David Levinson and coauthors.
+- Author-created derived workbooks and repository documentation: released under CC BY 4.0 unless a file-level note says otherwise.
 - ADB source workbook: retain original ADB/public-institutional source terms; do not relicense as author-created material.
-- Published paper PDF: included as a local reference copy for audit convenience; public redistribution should follow publisher/open-access terms.
+- Published paper PDF: not redistributed in this public package; cite the DOI instead.

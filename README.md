@@ -6,13 +6,12 @@ Wang, Y., & Levinson, D. M. (2023). The Accuracy Of Benefit-Cost Analysis For Tr
 
 ## Status
 
-Pipeline status: `READY-TO-UPLOAD/PUBLIC`
+Pipeline status: `PUBLIC-GITHUB-PACKAGE`
 
-Yadi Wang supplied the ADB paper data folder on 2026-05-31. The package contains project-level and cash-flow workbooks plus the ADB success-rates source workbook used for the paper.
+Yadi Wang supplied the ADB paper data folder on 2026-05-31. The package contains project-level and cash-flow workbooks plus the ADB success-rates source workbook used for the paper. The published article itself is cited by DOI rather than redistributed in this repository.
 
 ## Included Files
 
-- `paper/Revised_The_Accuracy_of_Benefit_Cost_Analysis_for_Transport_Projects_supported_by_the_Asian_Development_Bank.pdf`: local reference copy of the published paper.
 - `data/ADBRoads.xlsx`: sampled ADB road-project analysis workbook.
 - `data/ADB_EIRR_CashFlows.xlsx`: project cash-flow and EIRR workbook.
 - `data/adb-success-rates-database-2018.xlsx`: ADB success-rates source workbook.
@@ -21,10 +20,10 @@ Yadi Wang supplied the ADB paper data folder on 2026-05-31. The package contains
 - `CHECKSUMS.sha256`: SHA-256 checksums.
 - `metadata/COAUTHOR_DELIVERY_20260531.md`: delivery note.
 
-## Release Boundary
+## License And Release Boundary
 
-The public package boundary is the paper-specific workbooks, documentation, and reference PDF. The ADB source workbook remains third-party/public-institutional source material; repository documentation should not imply that the authors created or relicensed ADB source records.
+The public package boundary is the paper-specific workbooks, documentation, and source-data provenance. The ADB source workbook remains third-party/public-institutional source material; repository documentation does not imply that the authors created or relicensed ADB source records. See `LICENSE.md`.
 
-## Remaining Work
+## Published Paper
 
-Before upload, set final repository license language that distinguishes author-created derived materials from ADB source material.
+The paper is available at https://doi.org/10.1016/j.eastsj.2023.100104.
