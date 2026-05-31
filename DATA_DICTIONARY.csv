@@ -1,0 +1,8 @@
+file,sheet,rows,columns,description
+ADBRoads.xlsx,ADBRoads,61,73,"ADB road-project analysis workbook."
+ADBRoads.xlsx,Sheet4,61,86,"Supplementary ADB road-project analysis sheet."
+ADBRoads.xlsx,EIRR,80,93,"Economic internal rate of return fields and comparisons."
+ADB_EIRR_CashFlows.xlsx,project_cash_flow_sheets,variable,variable,"Project-level EIRR/cash-flow sheets named by ADB project identifiers."
+adb-success-rates-database-2018.xlsx,Disclaimer,23,16,"ADB source workbook disclaimer sheet."
+adb-success-rates-database-2018.xlsx,Annotation,90,3,"ADB source workbook annotation/codebook sheet."
+adb-success-rates-database-2018.xlsx,Data,513,62,"ADB success-rates data sheet."
